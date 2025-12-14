@@ -1,0 +1,317 @@
+{
+    "onb_page1_title": "مرحباً بكم في help+",
+    "@onb_page1_title": {
+        "description": "Onboarding page 1 title"
+    },
+    "onb_page1_desc": "سجل منتجاتك بسهولة واستفد من عالم من خدمات الدعم. من الإبلاغ عن المشكلات إلى طلب الإصلاحات ونقل الضمانات، نحن هنا لمساعدتك.",
+    "@onb_page1_desc": {
+        "description": "Onboarding page 1 description"
+    },
+    "onb_page2_title": "أفضل دعم شامل لكل خدماتك",
+    "@onb_page2_title": {
+        "description": "Onboarding page 2 title"
+    },
+    "onb_page2_desc": "سجل أجهزتك بسرعة، قدم شكواك بكل سهولة، وانقل ضمانات أجهزتك بسهولة. اكتشف خدمات إضافية مثل تتبع الأجهزة والتأمين.",
+    "@onb_page2_desc": {
+        "description": "Onboarding page 2 description"
+    },
+    "onb_skip": "تخطي",
+    "@onb_skip": {
+        "description": "Skip button label on onboarding"
+    },
+    "onb_next": "التالي",
+    "@onb_next": {
+        "description": "Next button label on onboarding"
+    },
+    "onb_start": "ابدأ استخدام help+",
+    "@onb_start": {
+        "description": "Start button label on last onboarding page"
+    },
+    "auth_banner_login_features": "سجّل الدخول لتستكشف كل ميزاتنا",
+    "@auth_banner_login_features": {
+        "description": "Top banner text shown on auth screens"
+    },
+    "auth_welcome_back": "مرحباً بعودتك",
+    "@auth_welcome_back": {
+        "description": "Login sheet main title"
+    },
+    "auth_create_account": "إنشاء حساب",
+    "@auth_create_account": {
+        "description": "Signup sheet main title"
+    },
+    "auth_forgot_password_title": "نسيت كلمة المرور؟",
+    "@auth_forgot_password_title": {
+        "description": "Forget password sheet subtitle"
+    },
+    "auth_enter_phone_get_otp": "أدخل رقم الهاتف للحصول على رمز التحقق",
+    "@auth_enter_phone_get_otp": {
+        "description": "Forget password page instruction to enter phone"
+    },
+    "auth_reset_your_password": "أعد تعيين كلمة المرور",
+    "@auth_reset_your_password": {
+        "description": "Reset password page banner text"
+    },
+    "auth_create_new_password": "إنشاء كلمة مرور جديدة",
+    "@auth_create_new_password": {
+        "description": "Reset password sheet title"
+    },
+    "otp_instruction": "يرجى إدخال رمز التحقق المُرسل إلى هاتفك",
+    "@otp_instruction": {
+        "description": "OTP screen instruction text"
+    },
+    "otp_title": "أدخل رمز التحقق",
+    "@otp_title": {
+        "description": "OTP screen title"
+    },
+    "otp_resend": "إعادة إرسال الرمز",
+    "@otp_resend": {
+        "description": "Resend OTP button label"
+    },
+    "otp_resend_in": "إعادة الإرسال خلال {seconds}ث",
+    "@otp_resend_in": {
+        "description": "Resend OTP disabled label with countdown",
+        "placeholders": {
+            "seconds": {
+                "type": "int"
+            }
+        }
+    },
+    "otp_invalid": "رمز التحقق غير صحيح. حاول مرة أخرى.",
+    "@otp_invalid": {
+        "description": "Shown when OTP verification result is invalid"
+    },
+    "otp_verification_failed": "فشل التحقق: {error}",
+    "@otp_verification_failed": {
+        "description": "Shown when OTP verification throws an error",
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "otp_resent_success": "تمت إعادة إرسال رمز التحقق بنجاح",
+    "@otp_resent_success": {
+        "description": "Shown after resending OTP successfully"
+    },
+    "otp_resend_failed": "فشل إعادة إرسال الرمز: {error}",
+    "@otp_resend_failed": {
+        "description": "Shown when resending OTP fails",
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "reset_password_success_snackbar": "تمت إعادة تعيين كلمة المرور بنجاح!",
+    "@reset_password_success_snackbar": {
+        "description": "Snackbar shown after resetting password successfully"
+    },
+    "common_login": "تسجيل الدخول",
+    "@common_login": {
+        "description": "Generic login label"
+    },
+    "common_sign_up": "إنشاء حساب",
+    "@common_sign_up": {
+        "description": "Generic sign up label"
+    },
+    "common_send": "إرسال",
+    "@common_send": {
+        "description": "Generic send button label"
+    },
+    "common_reset_password": "إعادة تعيين كلمة المرور",
+    "@common_reset_password": {
+        "description": "Generic reset password label"
+    },
+    "common_reset_password_button": "إعادة تعيين كلمة المرور",
+    "@common_reset_password_button": {
+        "description": "Reset password primary button label"
+    },
+    "common_forgot_password": "نسيت كلمة المرور؟",
+    "@common_forgot_password": {
+        "description": "Forgot password button label"
+    },
+    "common_dont_have_account": "ليس لديك حساب؟",
+    "@common_dont_have_account": {
+        "description": "Login footer text"
+    },
+    "common_already_have_account": "لديك حساب بالفعل؟",
+    "@common_already_have_account": {
+        "description": "Signup footer text"
+    },
+    "common_get_started": "ابدأ الآن",
+    "@common_get_started": {
+        "description": "Get started button label"
+    },
+    "done_account_created_title": "تم إنشاء حسابك بنجاح!",
+    "@done_account_created_title": {
+        "description": "Done screen title after successful signup"
+    },
+    "done_discover_app": "اكتشف تطبيقك",
+    "@done_discover_app": {
+        "description": "Done screen subtitle"
+    },
+    "home_todo": "الصفحة الرئيسية (قيد الإنشاء)",
+    "@home_todo": {
+        "description": "Placeholder home screen title"
+    },
+    "field_phone_number_label": "رقم الهاتف",
+    "@field_phone_number_label": {
+        "description": "Phone number field label"
+    },
+    "field_phone_number_hint": "مثال: 1012345678",
+    "@field_phone_number_hint": {
+        "description": "Phone number field hint"
+    },
+    "field_name_label": "الاسم",
+    "@field_name_label": {
+        "description": "Name field label"
+    },
+    "field_name_hint": "أدخل اسمك",
+    "@field_name_hint": {
+        "description": "Name field hint"
+    },
+    "field_email_label": "البريد الإلكتروني",
+    "@field_email_label": {
+        "description": "Email field label"
+    },
+    "field_email_hint": "أدخل بريدك الإلكتروني",
+    "@field_email_hint": {
+        "description": "Email field hint"
+    },
+    "field_password_label": "كلمة المرور",
+    "@field_password_label": {
+        "description": "Password field label"
+    },
+    "field_password_hint": "أدخل كلمة المرور",
+    "@field_password_hint": {
+        "description": "Password field hint"
+    },
+    "field_new_password_label": "كلمة المرور الجديدة",
+    "@field_new_password_label": {
+        "description": "New password field label"
+    },
+    "field_new_password_hint": "أدخل كلمة المرور الجديدة",
+    "@field_new_password_hint": {
+        "description": "New password field hint"
+    },
+    "field_confirm_password_label": "تأكيد كلمة المرور",
+    "@field_confirm_password_label": {
+        "description": "Confirm password field label"
+    },
+    "field_confirm_password_hint": "أكد كلمة المرور",
+    "@field_confirm_password_hint": {
+        "description": "Confirm password field hint"
+    },
+    "field_confirm_new_password_hint": "أكد كلمة المرور الجديدة",
+    "@field_confirm_new_password_hint": {
+        "description": "Confirm new password field hint"
+    },
+    "tooltip_show_password": "إظهار كلمة المرور",
+    "@tooltip_show_password": {
+        "description": "Tooltip for showing password"
+    },
+    "tooltip_hide_password": "إخفاء كلمة المرور",
+    "@tooltip_hide_password": {
+        "description": "Tooltip for hiding password"
+    },
+    "tooltip_select_country": "اختر الدولة",
+    "@tooltip_select_country": {
+        "description": "Tooltip for selecting country in phone field"
+    },
+    "validation_password_required": "كلمة المرور مطلوبة",
+    "@validation_password_required": {
+        "description": "Password required validation error"
+    },
+    "validation_password_min6": "الحد الأدنى 6 أحرف",
+    "@validation_password_min6": {
+        "description": "Password minimum length validation error"
+    },
+    "validation_password_min8": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+    "@validation_password_min8": {
+        "description": "Strong password min length validation error"
+    },
+    "validation_password_uppercase": "يجب أن تحتوي كلمة المرور على حرف كبير واحد",
+    "@validation_password_uppercase": {
+        "description": "Strong password uppercase requirement validation error"
+    },
+    "validation_password_lowercase": "يجب أن تحتوي كلمة المرور على حرف صغير واحد",
+    "@validation_password_lowercase": {
+        "description": "Strong password lowercase requirement validation error"
+    },
+    "validation_password_number": "يجب أن تحتوي كلمة المرور على رقم واحد",
+    "@validation_password_number": {
+        "description": "Strong password number requirement validation error"
+    },
+    "validation_password_special": "يجب أن تحتوي كلمة المرور على رمز خاص واحد",
+    "@validation_password_special": {
+        "description": "Strong password special character requirement validation error"
+    },
+    "validation_confirm_password_required": "تأكيد كلمة المرور مطلوب",
+    "@validation_confirm_password_required": {
+        "description": "Confirm password required validation error"
+    },
+    "validation_passwords_not_match": "كلمتا المرور غير متطابقتين",
+    "@validation_passwords_not_match": {
+        "description": "Passwords mismatch validation error"
+    },
+    "validation_name_required": "الاسم مطلوب",
+    "@validation_name_required": {
+        "description": "Name required validation error"
+    },
+    "validation_email_required": "البريد الإلكتروني مطلوب",
+    "@validation_email_required": {
+        "description": "Email required validation error"
+    },
+    "validation_email_invalid": "أدخل بريدًا إلكترونيًا صحيحًا",
+    "@validation_email_invalid": {
+        "description": "Email invalid validation error"
+    },
+    "validation_phone_required": "رقم الهاتف مطلوب",
+    "@validation_phone_required": {
+        "description": "Phone required validation error"
+    },
+    "validation_phone_invalid": "أدخل رقم هاتف صحيحًا",
+    "@validation_phone_invalid": {
+        "description": "Phone invalid validation error"
+    },
+    "password_req_min8": "8 أحرف على الأقل",
+    "@password_req_min8": {
+        "description": "Password requirement short text: min 8"
+    },
+    "password_req_uppercase": "حرف كبير واحد على الأقل",
+    "@password_req_uppercase": {
+        "description": "Password requirement short text: uppercase"
+    },
+    "password_req_lowercase": "حرف صغير واحد على الأقل",
+    "@password_req_lowercase": {
+        "description": "Password requirement short text: lowercase"
+    },
+    "password_req_number": "رقم واحد على الأقل",
+    "@password_req_number": {
+        "description": "Password requirement short text: number"
+    },
+    "password_req_special": "رمز خاص واحد على الأقل",
+    "@password_req_special": {
+        "description": "Password requirement short text: special char"
+    },
+    "country_egypt": "مصر",
+    "@country_egypt": {
+        "description": "Country name: Egypt"
+    },
+    "country_saudi_arabia": "السعودية",
+    "@country_saudi_arabia": {
+        "description": "Country name: Saudi Arabia"
+    },
+    "country_uae": "الإمارات",
+    "@country_uae": {
+        "description": "Country name: UAE"
+    },
+    "country_united_states": "الولايات المتحدة",
+    "@country_united_states": {
+        "description": "Country name: United States"
+    },
+    "country_united_kingdom": "المملكة المتحدة",
+    "@country_united_kingdom": {
+        "description": "Country name: United Kingdom"
+    }
+}

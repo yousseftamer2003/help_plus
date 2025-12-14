@@ -1,0 +1,317 @@
+{
+    "onb_page1_title": "Welcome to help+",
+    "@onb_page1_title": {
+        "description": "Onboarding page 1 title"
+    },
+    "onb_page1_desc": "Register your products easily and benefit from a world of support services. From reporting issues to requesting repairs and transferring warranties—we're here to help.",
+    "@onb_page1_desc": {
+        "description": "Onboarding page 1 description"
+    },
+    "onb_page2_title": "Best all‑in‑one support for your services",
+    "@onb_page2_title": {
+        "description": "Onboarding page 2 title"
+    },
+    "onb_page2_desc": "Register your devices fast, submit complaints easily, and transfer your device warranties smoothly. Discover extra services like device tracking and insurance.",
+    "@onb_page2_desc": {
+        "description": "Onboarding page 2 description"
+    },
+    "onb_skip": "Skip",
+    "@onb_skip": {
+        "description": "Skip button label on onboarding"
+    },
+    "onb_next": "Next",
+    "@onb_next": {
+        "description": "Next button label on onboarding"
+    },
+    "onb_start": "Start using help+",
+    "@onb_start": {
+        "description": "Start button label on last onboarding page"
+    },
+    "auth_banner_login_features": "Login to see all our features",
+    "@auth_banner_login_features": {
+        "description": "Top banner text shown on auth screens"
+    },
+    "auth_welcome_back": "Welcome back",
+    "@auth_welcome_back": {
+        "description": "Login sheet main title"
+    },
+    "auth_create_account": "Create an account",
+    "@auth_create_account": {
+        "description": "Signup sheet main title"
+    },
+    "auth_forgot_password_title": "Forget password?",
+    "@auth_forgot_password_title": {
+        "description": "Forget password sheet subtitle"
+    },
+    "auth_enter_phone_get_otp": "Enter the phone number to get OTP",
+    "@auth_enter_phone_get_otp": {
+        "description": "Forget password page instruction to enter phone"
+    },
+    "auth_reset_your_password": "Reset your password",
+    "@auth_reset_your_password": {
+        "description": "Reset password page banner text"
+    },
+    "auth_create_new_password": "Create new password",
+    "@auth_create_new_password": {
+        "description": "Reset password sheet title"
+    },
+    "otp_instruction": "Please enter the OTP code sent to your phone",
+    "@otp_instruction": {
+        "description": "OTP screen instruction text"
+    },
+    "otp_title": "Enter OTP code",
+    "@otp_title": {
+        "description": "OTP screen title"
+    },
+    "otp_resend": "Resend OTP",
+    "@otp_resend": {
+        "description": "Resend OTP button label"
+    },
+    "otp_resend_in": "Resend OTP in {seconds}s",
+    "@otp_resend_in": {
+        "description": "Resend OTP disabled label with countdown",
+        "placeholders": {
+            "seconds": {
+                "type": "int"
+            }
+        }
+    },
+    "otp_invalid": "Invalid OTP code. Please try again.",
+    "@otp_invalid": {
+        "description": "Shown when OTP verification result is invalid"
+    },
+    "otp_verification_failed": "Verification failed: {error}",
+    "@otp_verification_failed": {
+        "description": "Shown when OTP verification throws an error",
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "otp_resent_success": "OTP code has been resent successfully",
+    "@otp_resent_success": {
+        "description": "Shown after resending OTP successfully"
+    },
+    "otp_resend_failed": "Failed to resend OTP: {error}",
+    "@otp_resend_failed": {
+        "description": "Shown when resending OTP fails",
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "reset_password_success_snackbar": "Password reset successfully!",
+    "@reset_password_success_snackbar": {
+        "description": "Snackbar shown after resetting password successfully"
+    },
+    "common_login": "Login",
+    "@common_login": {
+        "description": "Generic login label"
+    },
+    "common_sign_up": "Sign up",
+    "@common_sign_up": {
+        "description": "Generic sign up label"
+    },
+    "common_send": "Send",
+    "@common_send": {
+        "description": "Generic send button label"
+    },
+    "common_reset_password": "Reset password",
+    "@common_reset_password": {
+        "description": "Generic reset password label"
+    },
+    "common_reset_password_button": "Reset Password",
+    "@common_reset_password_button": {
+        "description": "Reset password primary button label"
+    },
+    "common_forgot_password": "Forgot password?",
+    "@common_forgot_password": {
+        "description": "Forgot password button label"
+    },
+    "common_dont_have_account": "Don't have an account?",
+    "@common_dont_have_account": {
+        "description": "Login footer text"
+    },
+    "common_already_have_account": "Already have an account?",
+    "@common_already_have_account": {
+        "description": "Signup footer text"
+    },
+    "common_get_started": "Get Started",
+    "@common_get_started": {
+        "description": "Get started button label"
+    },
+    "done_account_created_title": "Your account has been created successfully!",
+    "@done_account_created_title": {
+        "description": "Done screen title after successful signup"
+    },
+    "done_discover_app": "Discover your app",
+    "@done_discover_app": {
+        "description": "Done screen subtitle"
+    },
+    "home_todo": "Home Screen (TODO)",
+    "@home_todo": {
+        "description": "Placeholder home screen title"
+    },
+    "field_phone_number_label": "Phone number",
+    "@field_phone_number_label": {
+        "description": "Phone number field label"
+    },
+    "field_phone_number_hint": "e.g. 1012345678",
+    "@field_phone_number_hint": {
+        "description": "Phone number field hint"
+    },
+    "field_name_label": "Name",
+    "@field_name_label": {
+        "description": "Name field label"
+    },
+    "field_name_hint": "Enter your name",
+    "@field_name_hint": {
+        "description": "Name field hint"
+    },
+    "field_email_label": "Email",
+    "@field_email_label": {
+        "description": "Email field label"
+    },
+    "field_email_hint": "Enter your email",
+    "@field_email_hint": {
+        "description": "Email field hint"
+    },
+    "field_password_label": "Password",
+    "@field_password_label": {
+        "description": "Password field label"
+    },
+    "field_password_hint": "Enter your password",
+    "@field_password_hint": {
+        "description": "Password field hint"
+    },
+    "field_new_password_label": "New Password",
+    "@field_new_password_label": {
+        "description": "New password field label"
+    },
+    "field_new_password_hint": "Enter your new password",
+    "@field_new_password_hint": {
+        "description": "New password field hint"
+    },
+    "field_confirm_password_label": "Confirm Password",
+    "@field_confirm_password_label": {
+        "description": "Confirm password field label"
+    },
+    "field_confirm_password_hint": "Confirm your password",
+    "@field_confirm_password_hint": {
+        "description": "Confirm password field hint"
+    },
+    "field_confirm_new_password_hint": "Confirm your new password",
+    "@field_confirm_new_password_hint": {
+        "description": "Confirm new password field hint"
+    },
+    "tooltip_show_password": "Show password",
+    "@tooltip_show_password": {
+        "description": "Tooltip for showing password"
+    },
+    "tooltip_hide_password": "Hide password",
+    "@tooltip_hide_password": {
+        "description": "Tooltip for hiding password"
+    },
+    "tooltip_select_country": "Select country",
+    "@tooltip_select_country": {
+        "description": "Tooltip for selecting country in phone field"
+    },
+    "validation_password_required": "Password is required",
+    "@validation_password_required": {
+        "description": "Password required validation error"
+    },
+    "validation_password_min6": "Minimum 6 characters",
+    "@validation_password_min6": {
+        "description": "Password minimum length validation error"
+    },
+    "validation_password_min8": "Password must be at least 8 characters",
+    "@validation_password_min8": {
+        "description": "Strong password min length validation error"
+    },
+    "validation_password_uppercase": "Password must include 1 uppercase letter",
+    "@validation_password_uppercase": {
+        "description": "Strong password uppercase requirement validation error"
+    },
+    "validation_password_lowercase": "Password must include 1 lowercase letter",
+    "@validation_password_lowercase": {
+        "description": "Strong password lowercase requirement validation error"
+    },
+    "validation_password_number": "Password must include 1 number",
+    "@validation_password_number": {
+        "description": "Strong password number requirement validation error"
+    },
+    "validation_password_special": "Password must include 1 special character",
+    "@validation_password_special": {
+        "description": "Strong password special character requirement validation error"
+    },
+    "validation_confirm_password_required": "Confirm password is required",
+    "@validation_confirm_password_required": {
+        "description": "Confirm password required validation error"
+    },
+    "validation_passwords_not_match": "Passwords do not match",
+    "@validation_passwords_not_match": {
+        "description": "Passwords mismatch validation error"
+    },
+    "validation_name_required": "Name is required",
+    "@validation_name_required": {
+        "description": "Name required validation error"
+    },
+    "validation_email_required": "Email is required",
+    "@validation_email_required": {
+        "description": "Email required validation error"
+    },
+    "validation_email_invalid": "Enter a valid email",
+    "@validation_email_invalid": {
+        "description": "Email invalid validation error"
+    },
+    "validation_phone_required": "Phone number is required",
+    "@validation_phone_required": {
+        "description": "Phone required validation error"
+    },
+    "validation_phone_invalid": "Enter a valid phone number",
+    "@validation_phone_invalid": {
+        "description": "Phone invalid validation error"
+    },
+    "password_req_min8": "at least 8 characters",
+    "@password_req_min8": {
+        "description": "Password requirement short text: min 8"
+    },
+    "password_req_uppercase": "at least 1 uppercase letter",
+    "@password_req_uppercase": {
+        "description": "Password requirement short text: uppercase"
+    },
+    "password_req_lowercase": "at least 1 lowercase letter",
+    "@password_req_lowercase": {
+        "description": "Password requirement short text: lowercase"
+    },
+    "password_req_number": "at least 1 number",
+    "@password_req_number": {
+        "description": "Password requirement short text: number"
+    },
+    "password_req_special": "at least 1 special character",
+    "@password_req_special": {
+        "description": "Password requirement short text: special char"
+    },
+    "country_egypt": "Egypt",
+    "@country_egypt": {
+        "description": "Country name: Egypt"
+    },
+    "country_saudi_arabia": "Saudi Arabia",
+    "@country_saudi_arabia": {
+        "description": "Country name: Saudi Arabia"
+    },
+    "country_uae": "UAE",
+    "@country_uae": {
+        "description": "Country name: UAE"
+    },
+    "country_united_states": "United States",
+    "@country_united_states": {
+        "description": "Country name: United States"
+    },
+    "country_united_kingdom": "United Kingdom",
+    "@country_united_kingdom": {
+        "description": "Country name: United Kingdom"
+    }
+}
